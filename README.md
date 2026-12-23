@@ -1,4 +1,7 @@
 
+![BtCoins Admin Banner](screenshots/project-banner.png)
+
+
 <div align="center">
 
 # BtCoins Admin
