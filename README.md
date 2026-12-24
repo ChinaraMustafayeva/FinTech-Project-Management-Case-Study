@@ -252,73 +252,25 @@ These are expected outcomes of the proposed solution, not measured results from 
 ## 15. Project Documentation
 
 
-# Project Screenshots & Visual Evidence
 
-**Project:** BtCoins Admin  
-**Author:** Çinarə Mustafayeva  
-**Platform:** IWorkAny
+The following documents provide a structured overview of the BtCoins Admin project management and business analysis case study.
 
----
+| No. | Document | Description |
+|---|---|---|
+| 01 | [Business Requirements](documentation/01-Business-Requirements.md) | Functional and non-functional requirements |
+| 02 | [Project Scope](documentation/02-Project-Scope.md) | Project boundaries and deliverables |
+| 03 | [Project Plan](documentation/03-Project-Plan.md) | WBS, schedule and Gantt chart |
+| 04 | [Team Structure & RACI](documentation/04-Team-Structure-and-RACI.md) | Roles and responsibility matrix |
+| 05 | [Budget Planning](documentation/05-Budget-Planning.md) | Revised 60,000 AZN budget |
+| 06 | [Risk Management](documentation/06-Risk-Management.md) | Risk register and mitigation strategies |
+| 07 | [Meeting Management](documentation/07-Meeting-Management.md) | Meeting and communication planning |
+| 08 | [Acceptance Criteria](documentation/08-Acceptance-Criteria.md) | RTM, UAT and success indicators |
 
-This gallery presents visual evidence of the academic project planning activities performed using the IWorkAny project management platform.
+## 16. Project Evidence
 
-## 1. Project Overview
+Explore the [Screenshots Gallery](screenshots/README.md) for visual evidence of project planning, task allocation, Kanban workflow and meeting registration.
 
-Project configuration and general project management information.
 
-![Project Overview](project-overview.png)
-
-## 2. Kanban Board
-
-Visualization of planned tasks across project workflow stages.
-
-![Kanban Board](kanban-board.png)
-
-## 3. Project Task List
-
-The main work packages, planned deadlines and task allocation.
-
-### Part 1
-
-![Task List Part 1](task-list-01.png)
-
-### Part 2
-
-![Task List Part 2](task-list-02.png)
-
-## 4. Software Development Subtasks
-
-Detailed breakdown of the proposed software development activities.
-
-![Development Subtasks](subtasks.png)
-
-## 5. Kickoff Meeting
-
-Academic simulation of project initiation and meeting registration.
-
-![Kickoff Meeting](kickoff-meeting.png)
-
-## 6. Meeting Details
-
-Designated participants and planned discussion topics.
-
-![Meeting Details](meeting-details.png)
-
----
-
-## Evidence Note
-
-The screenshots represent academic project planning activities rather than completed software development.
-
-Some original interface content is in Azerbaijani.
-
-The project documentation provides English explanations of the planning activities.
-
-Personal information should be protected before public distribution.
-
----
-
-[Return to Main Project README](../README.md)
 
 
 ---
